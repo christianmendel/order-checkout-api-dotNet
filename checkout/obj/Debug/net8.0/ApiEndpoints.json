@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "checkout.Controllers.CheckoutController",
+    "Method": "Notify",
+    "RelativePath": "api/Checkout/notify",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "System.Object",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
